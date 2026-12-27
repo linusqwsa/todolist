@@ -5,6 +5,6 @@
 3. подключите эмулятор
 4. запустите программу
 
-<img width="299" height="313" alt="Снимок экрана 2026-12-27 003749" src="https://github.com/user-attachments/assets/d509e197-7f3d-4227-82d4-2b61ac82c432" /> 
+<img width="241" height="324" alt="Снимок экрана 2026-12-27 134305" src="https://github.com/user-attachments/assets/6bd544ba-52d6-43e1-b268-25f712ecce38" />
 
-(мой ноут не может запустить программу вообще поэтому могу показать только превью)
+<img width="383" height="296" alt="Снимок экрана 2026-12-27 140206" src="https://github.com/user-attachments/assets/cb0cb652-2313-4937-b6ec-55ede65d4e04" />
